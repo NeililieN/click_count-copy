@@ -12,7 +12,7 @@ const io = new Server(server);
 let average =0;
 
 
-app.use(express.static('public'));
+app.use(express.static('docs'));
 io.on('connection',(socket)=> {
     console.log('someone connected');
     socket.on ('result',(clicks)=>{console.log(clicks);
